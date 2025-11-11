@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>NOAA Weather Checker</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="./wa12.css">
+</head>
+<body>
+
+  <h1>NOAA Weather (US)</h1>
+
+  <div class="bar">
+    <input id="q" type="text" placeholder="Type a place (e.g. Boulder CO)">
+    <button id="go">Get forecast</button>
+    <button id="geo">Use my location</button>
+  </div>
+
+  <div class="small">
+    Uses National Weather Service (<code>api.weather.gov</code>) and Nominatim (to turn text into coordinates). No keys.
+  </div>
+
+  <div id="status" class="status">Loading…</div>
+  <div id="error" class="error"></div>
+
+  <div id="place" class="place"></div>
+  <div id="coords" class="coords"></div>
+
+  <div id="cards" class="cards"></div>
+
+  <script src="./wa12.js"></script>
+</body>
+</html>

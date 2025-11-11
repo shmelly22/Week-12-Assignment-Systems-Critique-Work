@@ -1,0 +1,91 @@
+body { 
+  font-family: Arial, sans-serif; 
+  margin: 16px; 
+  background: #f4f6f9; 
+}
+
+h1 { margin: 0 0 12px; }
+
+.bar { 
+  display: flex; 
+  gap: 8px; 
+  flex-wrap: wrap; 
+  margin-bottom: 10px; 
+}
+
+input[type="text"] { 
+  padding: 8px; 
+  border: 1px solid #ccc; 
+  border-radius: 4px; 
+  width: 280px; 
+  max-width: 100%; 
+}
+
+button { 
+  padding: 8px 10px; 
+  border: 1px solid #ccc; 
+  border-radius: 4px; 
+  background: #fff; 
+  cursor: pointer; 
+}
+
+button:hover { background: #eee; }
+
+.small { 
+  color: #555; 
+  font-size: 13px; 
+  margin-top: 6px; 
+}
+
+.status { 
+  background: #eef2ff; 
+  border: 1px solid #cfd9ff; 
+  padding: 8px; 
+  border-radius: 4px; 
+  margin: 8px 0; 
+  display: none; 
+}
+
+.error { 
+  background: #ffe9e9; 
+  border: 1px solid #ffc1c1; 
+  padding: 8px; 
+  border-radius: 4px; 
+  margin: 8px 0; 
+  display: none; 
+  color: #8b1c1c; 
+}
+
+.place { font-weight: bold; margin-top: 10px; }
+.coords { color: #555; font-size: 13px; }
+
+.cards { 
+  display: grid; 
+  grid-template-columns: repeat(2, minmax(0, 1fr)); 
+  gap: 10px; 
+  margin-top: 10px; 
+}
+
+@media (min-width: 720px) { 
+  .cards { grid-template-columns: repeat(4, 1fr); } 
+}
+
+.card { 
+  background: #fff; 
+  border: 1px solid #ddd; 
+  border-radius: 6px; 
+  padding: 10px; 
+}
+
+.card .when { 
+  font-weight: bold; 
+  margin-bottom: 4px; 
+}
+
+.card .temp { 
+  font-size: 18px; 
+  font-weight: bold; 
+  margin: 4px 0; 
+}
+
+.muted { color: #555; font-size: 14px; }
